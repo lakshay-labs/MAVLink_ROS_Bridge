@@ -1,0 +1,5 @@
+pymavlink
+rospy
+geometry_msgs
+std_msgs
+# Note: ROS (Noetic/Humble) should be installed on the system as the base framework.
